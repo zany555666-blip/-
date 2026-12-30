@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "cqooc 自动下一个",
+  "version": "1.8.2",
+  "description": "视频自动 2 倍速播放，播完自动打开下一个未完成的课件；阅读倒计时结束后自动到下一项",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.cqooc.com/*",
+        "https://cqooc.com/*"
+      ],
+      "js": [
+        "cqooc-auto-next.user.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
